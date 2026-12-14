@@ -5,73 +5,73 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Pill Pal: Med Reminders | Biteforest</title>
     <meta name="description" content="A simple, easy-to-see pill reminder for iPhone, built for my brother. It chimes again if you miss it, and you can log your dose by tapping or with Siri." />
-    <meta name="theme-color" content="#05010f" />
+    <meta name="theme-color" content="#0d0221" />
     <meta property="og:title" content="Pill Pal: Med Reminders" />
     <meta property="og:description" content="A pill reminder that chimes again if you miss it. Log your dose by tapping or with Siri." />
     <meta property="og:image" content="https://biteforest.art/pillpal/icon.png" />
     <meta property="og:url" content="https://biteforest.art/pillpal/" />
     <link rel="icon" href="icon.png" />
     <link rel="apple-touch-icon" href="icon.png" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=2" />
   </head>
   <body>
     <header class="hero">
-      <div class="floor"></div><div class="horizon"></div>
+      <img class="scene" src="scene.svg" width="4800" height="1240" alt="" />
       <div class="wrap">
         <p class="top"><a href="/">Biteforest</a></p>
         <div class="pitch">
-          <p class="brand"><img src="icon.png" alt="" width="72" height="72" />Pill Pal</p>
-          <h1>Ignore it and <span>it rings again</span></h1>
+          <h1><img src="wordmark.svg" alt="Pill Pal" /></h1>
           <p>My brother was frustrated by the options out there for keeping up with his prescriptions, so we built
             Pill Pal to help him stay on top of his health in a simple way that's easy to see.</p>
           <p>It's easy to swipe away a pill reminder and forget. This one chimes again, and helps you remember and
             log your dose by touch or by voice.</p>
           <p class="status">Coming soon to the App Store</p>
         </div>
-        <img class="phone" src="due.jpg" width="736" height="1600" alt="Pill Pal's Today screen. A Take now card lists Metformin and Vitamin D above a large green button that says I took them." />
       </div>
     </header>
 
     <main>
-      <section class="wrap">
-        <h2>How it works</h2>
-        <ol class="steps">
-          <li>Add your medicines and the times you take them.</li>
-          <li>Your iPhone rings when one is due, then again every hour if you don't log it.</li>
-          <li>Tap "I took them" in the app, press and hold the reminder on your Lock Screen, or tell Siri
-            "I took my pills in Pill Pal."</li>
-        </ol>
-
-        <div class="show">
-          <img class="phone" src="done.jpg" width="736" height="1600" loading="lazy" alt="The Today screen after logging. It says You're all set, next pills at 8:00 PM." />
-          <div>
-            <h2>Big words, big buttons</h2>
-            <p>The Today screen tells you what to take now, what you've taken and what you missed. It follows your
-              iPhone's text size and works with VoiceOver.</p>
-            <p>You can also ask Siri, "What pills do I need in Pill Pal?"</p>
-          </div>
+      <section class="wrap screens">
+        <div>
+          <div><h2>What to take now</h2>
+            <p>One big green button logs everything that's due.</p></div>
+          <div class="crop"><img src="due.jpg" width="736" height="1600" alt="The Today screen. A Take now card lists Metformin and Vitamin D above a large green button that says I took them." /></div>
         </div>
-
-        <div class="show flip">
-          <img class="phone" src="log.jpg" width="736" height="1600" loading="lazy" alt="The Log screen, listing each medicine with the time it was taken and the time it was due." />
-          <div>
-            <h2>Did I take it already?</h2>
-            <p>Check the log. It keeps every dose with the time you took it, and you can share it as plain text before
-              a doctor's visit.</p>
-          </div>
+        <div>
+          <div><h2>What you've taken</h2>
+            <p>Check the Today screen to see if you're done and when the next pills are.</p></div>
+          <div class="crop"><img src="done.jpg" width="736" height="1600" alt="The Today screen after logging. It says You're all set, next pills at 8:00 PM." /></div>
         </div>
-
-        <h2>It knows when to stop</h2>
-        <p class="note">Reminders stop after 4 hours, or when the next dose is due, so you don't get pushed to take an old
-          dose late. Repeat reminders stay quiet at night. You can change the timing and the quiet hours in Settings.</p>
+        <div>
+          <div><h2>When you took it</h2>
+            <p>The log keeps every dose. You can share it as plain text with your doctor.</p></div>
+          <div class="crop"><img src="log.jpg" width="736" height="1600" alt="The Log screen, listing each medicine with the time it was taken and the time it was due." /></div>
+        </div>
       </section>
 
-      <section class="band">
+      <section class="siri">
         <div class="wrap">
-          <h2>Your log stays yours</h2>
-          <p>There's no Pill Pal account, no ads and no tracking. Your medicines and log live on your iPhone and in your
-            own private iCloud, where I can't see them. <a href="/pillpal/privacy.html">Read the privacy policy</a></p>
+          <p class="say">"Hey Siri, I took my pills in Pill Pal."</p>
+          <p>That logs whatever's due. You can also ask "What pills do I need in Pill Pal?" The app works with
+            VoiceOver and follows your iPhone's text size, too.</p>
+        </div>
+      </section>
 
+      <section class="wrap facts">
+        <div>
+          <h2>How it works</h2>
+          <ol>
+            <li>Add your medicines and the times you take them.</li>
+            <li>Your iPhone rings when one is due, then again every hour if you don't log it.</li>
+            <li>Log it in the app, with Siri, or by pressing and holding the reminder on your Lock Screen.</li>
+          </ol>
+        </div>
+        <div>
+          <h2>When it stops</h2>
+          <p>Reminders stop after 4 hours, or when the next dose is due, so you don't get pushed to take an old dose
+            late. Repeats stay quiet at night. You can change all of that in Settings.</p>
+        </div>
+        <div>
           <h2>Help</h2>
           <dl>
             <dt>Reminders aren't ringing</dt>
@@ -81,6 +81,12 @@
             <dt>Anything else</dt>
             <dd>Email <a href="mailto:dev@fieldcart.app">dev@fieldcart.app</a>.</dd>
           </dl>
+        </div>
+        <div>
+          <h2>Your log stays yours</h2>
+          <p>There's no Pill Pal account, no ads and no tracking. Your medicines and log live on your iPhone and in your
+            own private iCloud, where I can't see them.</p>
+          <p><a href="/pillpal/privacy.html">Read the privacy policy</a></p>
         </div>
       </section>
     </main>
