@@ -1,0 +1,67 @@
+/* Pill Pal "Night Drive" look, matching the app icon and App Store screenshots. */
+:root { --night: #05010f; --violet: #1b0640; --pink: #ff2fa8; --cyan: #5ceffb; --sun: #ff9d2e; --text: #fff; --soft: #e8dcff; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; background: var(--night); }
+body { background: var(--night); color: var(--soft); font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 1.25rem; line-height: 1.55; }
+a { color: var(--cyan); text-underline-offset: 0.2em; }
+a:focus-visible { outline: 3px solid var(--sun); outline-offset: 4px; border-radius: 4px; }
+h1, h2, h3, strong { color: var(--text); }
+h1, h2 { font-weight: 900; letter-spacing: -0.03em; line-height: 1.08; text-wrap: balance; }
+.wrap { width: min(68rem, 100% - 3rem); margin-inline: auto; }
+
+.hero { position: relative; overflow: hidden; isolation: isolate;
+  background: url(stars.svg), linear-gradient(180deg, #05010f 0%, #1b0640 45%, #55107c 72%, #b3126f 100%); }
+.floor { position: absolute; z-index: 0; left: 0; right: 0; bottom: 0; height: 13rem; overflow: hidden; background: #14032e url(grid.svg) 50% 0 / auto 100% no-repeat; }
+.horizon { position: absolute; z-index: 0; left: 0; right: 0; bottom: 13rem; height: 4px; background: var(--sun); box-shadow: 0 0 20px 6px #ff7a1c99; }
+.hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) 24rem; column-gap: 4.5rem; align-items: start; padding-top: 2rem; }
+.top { grid-column: 1 / -1; margin-bottom: 3rem; font-size: 1.125rem; }
+.top a { color: var(--soft); }
+.pitch { padding-bottom: 16rem; }
+.brand { display: flex; align-items: center; gap: 1rem; color: var(--text); font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 1.5rem; }
+.brand img { width: 4.5rem; height: 4.5rem; border-radius: 1rem; box-shadow: 0 0 0 2px var(--cyan), 0 0 24px #19c9ee88; }
+.hero h1 { font-size: clamp(2.7rem, 6vw, 4.5rem); text-shadow: 0 0 18px #ff2fa8cc; margin-bottom: 1.75rem; }
+.hero h1 span { display: block; color: var(--cyan); text-shadow: 0 0 18px #19c9eecc; }
+.pitch p { max-width: 36rem; margin-bottom: 1.1rem; }
+.status { display: inline-block; margin-top: 0.75rem; padding: 0.8rem 1.4rem; border-radius: 99px; white-space: nowrap; background: var(--cyan); color: #05010f; font-weight: 800; text-decoration: none; }
+.phone { display: block; width: 100%; height: auto; border-radius: 2.6rem; border: 4px solid #07020f; box-shadow: 0 0 0 2px var(--cyan), 0 0 36px 4px #19c9ee88; }
+.hero .phone { margin-bottom: -5rem; }
+
+main section { padding-block: 5rem; }
+main h2 { font-size: clamp(2rem, 4.5vw, 3rem); margin-bottom: 1.5rem; }
+.steps { padding-left: 1.4em; max-width: 42rem; }
+.steps li { margin-bottom: 0.9rem; padding-left: 0.4rem; }
+.steps li::marker { color: var(--pink); font-weight: 900; }
+.show { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 4.5rem; align-items: center; padding-block: 3rem; }
+.show.flip { grid-template-columns: minmax(0, 1fr) 17rem; }
+.show.flip .phone { order: 2; }
+.show p { max-width: 34rem; }
+.show p + p { margin-top: 1rem; }
+.band { background: var(--violet); }
+.band p, .band dl { max-width: 42rem; }
+.band h2:not(:first-child) { margin-top: 4rem; }
+.band dt { color: var(--text); font-weight: 700; }
+.band dd { margin-bottom: 1.25rem; }
+footer { padding-block: 2.5rem; font-size: 1.0625rem; }
+footer p + p { margin-top: 0.75rem; }
+
+.doc { max-width: 44rem; padding-block: 2rem 1rem; }
+.doc h1 { font-size: clamp(2.2rem, 7vw, 3.2rem); margin-bottom: 0.75rem; }
+.doc .effective { margin-bottom: 2.5rem; }
+.doc h2 { font-size: 1.6rem; margin: 2.5rem 0 0.75rem; }
+.doc p, .doc ul { margin-bottom: 1rem; }
+.doc ul { padding-left: 1.5rem; }
+.doc li { margin-bottom: 0.5rem; }
+.doc-page { border-top: 4px solid var(--sun); }
+
+@media (max-width: 56rem) {
+  .hero .wrap, .show, .show.flip { grid-template-columns: minmax(0, 1fr); }
+  .top { margin-bottom: 2rem; }
+  .pitch { padding-bottom: 3rem; }
+  .phone { max-width: 19rem; margin-inline: auto; }
+  .hero .phone { margin-bottom: -7rem; }
+  .show { gap: 2.5rem; }
+  .status { font-size: 1.125rem; }
+  .show .phone, .show.flip .phone { order: 2; }
+  main section { padding-block: 3.5rem; }
+}
+.note { max-width: 42rem; }
