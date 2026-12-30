@@ -89,6 +89,19 @@
         border-color: var(--border);
         background: transparent;
       }
+      div.project.has-page { position: relative; cursor: pointer; }
+      div.project.has-page:hover {
+        border-color: var(--amber);
+        background: rgba(232, 163, 60, 0.05);
+      }
+      .row-link { color: inherit; text-decoration: none; }
+      .row-link::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+      }
+      .has-page .project-links { position: relative; z-index: 1; }
       @media (max-width: 28rem) {
         div.project {
           flex-direction: column;
@@ -139,11 +152,9 @@
         <span class="project-name">TimeWarp</span>
         <span class="project-meta">iOS <span class="sep">·</span> Android</span>
       </a>
-      <div class="project">
-        <span class="project-name">FullRes</span>
+      <div class="project has-page">
+        <a class="project-name row-link" href="/fullres/">FullRes</a>
         <span class="project-links">
-          <a href="/fullres/">Web</a>
-          <span class="sep">·</span>
           <a href="https://apps.apple.com/us/app/fullres-story-reel-saver/id6846932950" target="_blank" rel="noopener">iOS</a>
           <span class="sep">·</span>
           <a href="https://play.google.com/store/apps/details?id=art.biteforest.fullres" target="_blank" rel="noopener">Android</a>
